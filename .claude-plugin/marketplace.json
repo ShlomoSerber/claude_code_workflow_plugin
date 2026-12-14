@@ -1,0 +1,12 @@
+{
+  "name": "workflow",
+  "description": "Team workflow rules for Claude Code.",
+  "owner": { "name": "Shlomo Serber", "url": "https://github.com/ShlomoSerber" },
+  "plugins": [
+    {
+      "name": "workflow",
+      "source": "./",
+      "description": "Session rules for tickets, PRs, reviews and docs, plus the documentar-tarea, escribir-pr and revisar-pr skills."
+    }
+  ]
+}
