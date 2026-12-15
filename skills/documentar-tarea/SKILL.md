@@ -22,8 +22,14 @@ Si el proyecto tiene su propio formato (su `CLAUDE.md` o sus skills de tareas), 
 
 ## Crear la tarea
 
-Antes de crear, buscá si ya existe (`list_tasks` con `search`). Asignala al usuario (`whoami`) y
-ponela en el sprint activo (`get_active_sprint`).
+Antes de crear, buscá si ya existe (`list_tasks` con `search`). Asignala al usuario (`whoami`).
+
+Ponela siempre en un sprint activo, nunca en el backlog: el tablero solo muestra los sprints
+activos. Un proyecto puede tener varios activos y `get_active_sprint` devuelve uno solo, que puede
+ser viejo. Mirá `list_sprints` y elegí entre los activos el que corresponde al trabajo: el de la
+tarea padre o de las tareas relacionadas, o el sprint vigente por fechas. Si no hay ninguno activo
+que encaje, preguntale al usuario en cuál va. Lo mismo al mover una tarea o cambiarla de proyecto:
+`update_task` con `project_id` y sin `sprint_id` la manda al backlog.
 
 **Título:** qué se logra, en una línea. "Los builds de QA suben a TestFlight", no "TestFlight".
 

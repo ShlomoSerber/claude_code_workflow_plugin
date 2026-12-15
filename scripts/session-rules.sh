@@ -8,10 +8,12 @@ Si el CLAUDE.md o los skills del proyecto definen algo más específico (formato
 flujo de tareas, dónde se documenta), gana lo del proyecto. Estas reglas cubren lo que falte.
 
 1. Ticket primero. Todo trabajo tiene un ticket en el documentador del proyecto. Antes de
-   cambiar algo, buscalo; si no existe, crealo (asignado al usuario con whoami, en el sprint
-   activo con get_active_sprint) y avisá cuál es. Si el ticket original vive en otro sistema
-   (Jira, GitLab, el tablero del cliente), el del documentador es una copia con título,
-   descripción y link al original, y sigue sus estados.
+   cambiar algo, buscalo; si no existe, crealo asignado al usuario (whoami) y avisá cuál es.
+   Toda tarea va siempre en un sprint activo, nunca en el backlog: si no, no aparece en el
+   tablero. Puede haber varios activos y get_active_sprint devuelve uno solo: elegí con
+   list_sprints el que corresponde al trabajo y, si ninguno encaja, preguntá. Si el ticket
+   original vive en otro sistema (Jira, GitLab, el tablero del cliente), el del documentador
+   es una copia con título, descripción y link al original, y sigue sus estados.
 2. Estado al día mientras trabajás, no al final, y sin que te lo pidan: In Progress al
    empezar (también una investigación); un comentario en cada avance, hallazgo o decisión;
    PR review al abrir el PR; Blocked solo con un bloqueo real de terceros ("verificar X" no

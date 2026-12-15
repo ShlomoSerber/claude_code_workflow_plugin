@@ -1,7 +1,7 @@
 {
   "name": "workflow",
   "displayName": "Workflow",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Team working rules for client projects: every task has a documentador ticket kept up to date, every change goes through a reviewed PR with a security pass, and every task has its spec and user manual. Adds the documentar-tarea, escribir-pr and revisar-pr skills.",
   "author": { "name": "Shlomo Serber", "url": "https://github.com/ShlomoSerber" },
   "repository": "https://github.com/ShlomoSerber/claude_code_workflow_plugin",
